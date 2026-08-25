@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>页面整理</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="brand">页面整理</h1>
+      <p class="tagline">只读摘要 · 本地复制</p>
+    </header>
+
+    <div id="status" class="status status-loading" role="status">
+      正在读取当前页面…
+    </div>
+
+    <main id="content" class="content hidden" hidden>
+      <section class="block">
+        <h2 class="label">标题</h2>
+        <p id="field-title" class="value title"></p>
+      </section>
+
+      <section class="block">
+        <h2 class="label">链接</h2>
+        <p id="field-url" class="value url"></p>
+      </section>
+
+      <section class="block" id="block-description" hidden>
+        <h2 class="label">摘要</h2>
+        <p id="field-description" class="value"></p>
+      </section>
+
+      <section class="meta-row" id="block-meta" hidden>
+        <div class="block half" id="block-author" hidden>
+          <h2 class="label">作者</h2>
+          <p id="field-author" class="value"></p>
+        </div>
+        <div class="block half" id="block-published" hidden>
+          <h2 class="label">发布时间</h2>
+          <p id="field-published" class="value"></p>
+        </div>
+      </section>
+
+      <section class="block" id="block-outline" hidden>
+        <h2 class="label">大纲</h2>
+        <ul id="field-outline" class="outline"></ul>
+      </section>
+
+      <section class="block">
+        <div class="label-row">
+          <h2 class="label">正文</h2>
+          <button type="button" id="btn-expand" class="link-btn hidden" hidden>
+            展开全文
+          </button>
+        </div>
+        <div id="field-body" class="body truncated"></div>
+      </section>
+
+      <div class="actions">
+        <button type="button" id="btn-md" class="btn primary">复制 Markdown</button>
+        <button type="button" id="btn-text" class="btn">复制纯文本</button>
+        <button type="button" id="btn-download" class="btn ghost">下载 .md</button>
+      </div>
+      <p id="toast" class="toast" hidden aria-live="polite"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
