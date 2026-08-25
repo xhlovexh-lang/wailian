@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Fixture 页面标题</title>
+    <meta name="description" content="这是一段 meta description。" />
+    <meta property="og:title" content="开放图谱标题" />
+    <meta property="og:description" content="开放图谱描述。" />
+    <meta name="author" content="李四" />
+    <meta property="article:published_time" content="2026-03-15T10:00:00+08:00" />
+    <link rel="canonical" href="https://example.com/articles/demo" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "开放图谱标题",
+        "author": { "@type": "Person", "name": "李四" },
+        "datePublished": "2026-03-15T10:00:00+08:00"
+      }
+    </script>
+  </head>
+  <body>
+    <nav><a href="/">首页导航应被忽略</a></nav>
+    <header><p>站点顶栏</p></header>
+    <main>
+      <article>
+        <h1>开放图谱标题</h1>
+        <h2>第一节</h2>
+        <p>这是正文第一段，用于验证提取。</p>
+        <h3>小节</h3>
+        <p>这是正文第二段，包含更多说明文字以便通过长度阈值。</p>
+        <p>第三段继续说明页面整理扩展应能抓取 article 内的主要内容。</p>
+      </article>
+    </main>
+    <aside>侧栏广告应跳过</aside>
+    <footer>页脚版权应跳过</footer>
+  </body>
+</html>
